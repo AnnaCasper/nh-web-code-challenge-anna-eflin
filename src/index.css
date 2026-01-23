@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com");
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.5;
+    font-weight: 200;
+
+    /* Brand Colors */
+    --white: #ffffff;
+    --gray: #737373;
+    --dark-gray: #333333;
+
+    /* Purple Scale */
+    --purple-light: #f4f5fe;
+    --purple-medium-light: #d8d9fe;
+    --purple-medium: #7670c7;
+    --purple-medium-dark: #4e4998;
+    --purple-dark: #25225c;
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+  }
+}
+
+a {
+  font-weight: 500;
+  color: var(--purple-medium-dark);
+  text-decoration: inherit;
+}
+a:hover {
+  color: var(--purple-medium-dark);
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  color: var(--gray);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: var(--dark-gray);
+}
+
+h2 {
+  font-size: 1.5em;
+  line-height: 1.1;
+  font-weight: 500;
+  color: var(--dark-gray);
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.4em 1.2em;
+  font-size: 1.1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--purple-medium-dark);
+  cursor: pointer;
+  transition: border-color 0.25s;
+  color: var(--white);
+  font-family: "Outfit", sans-serif;
+}
+button:hover {
+  border-color: var(--purple-medium-dark);
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+input {
+  border: 1px solid var(--gray);
+}
