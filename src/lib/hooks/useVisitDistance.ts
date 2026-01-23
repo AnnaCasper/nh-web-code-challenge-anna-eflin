@@ -82,7 +82,6 @@ export const useVisitDistance = () => {
       const shortestDistanceClinician = results.reduce((prev, curr) =>
         prev.distance < curr.distance ? prev : curr
       );
-      console.log(shortestDistanceClinician);
       setData(shortestDistanceClinician);
       setIsLoading(false);
     },
