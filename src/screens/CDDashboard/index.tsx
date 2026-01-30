@@ -57,6 +57,7 @@ const CDDashboard = () => {
         <ClinicianCard
           suggestedClinician={data.suggestedClinician}
           distance={data.distance}
+          suggestedLab={data.suggestedLab}
         />
       )}
     </div>
