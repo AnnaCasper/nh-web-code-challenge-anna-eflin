@@ -53,6 +53,12 @@ h2 {
   color: var(--dark-gray);
 }
 
+h3 {
+  font-size: 1.2em;
+  line-height: 1.1;
+  color: var(--dark-gray);
+}
+
 button {
   border-radius: 8px;
   border: 1px solid transparent;

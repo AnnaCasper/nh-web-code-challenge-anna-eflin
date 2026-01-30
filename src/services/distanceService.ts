@@ -1,5 +1,7 @@
-export type Geocode = { lat: number; lng: number };
+import type { Geocode } from "@/types/types";
 
+// Fetches the geocode (latitude and longitude) for a given address.
+// Returns the geocode or null if the address cannot be geocoded.
 export const getGeocode = async (address: string): Promise<Geocode | null> => {
   if (!address || address.length < 3) return null;
 
@@ -24,6 +26,8 @@ export const getGeocode = async (address: string): Promise<Geocode | null> => {
   return null;
 };
 
+// Fetches geocodes for multiple addresses concurrently.
+// Returns an array of geocodes, with null for addresses that cannot be geocoded.
 export const getGeocodes = async (
   addresses: string[]
 ): Promise<Map<string, Geocode | null>> => {
@@ -38,10 +42,9 @@ export const getGeocodes = async (
   return results;
 };
 
-export const calculateDistance = (
-  coord1: Geocode,
-  coord2: Geocode
-): number => {
+// Calculates the distance between two geocodes using the Haversine formula.
+// Returns the distance in kilometers.
+export const calculateDistance = (coord1: Geocode, coord2: Geocode): number => {
   const R = 6371;
   const dLat = (coord2.lat - coord1.lat) * (Math.PI / 180);
   const dLon = (coord2.lng - coord1.lng) * (Math.PI / 180);

@@ -3,9 +3,11 @@ import { Card } from "antd";
 const ClinicianCard = ({
   suggestedClinician,
   distance,
+  suggestedLab,
 }: {
   suggestedClinician: string | null;
   distance: number | null;
+  suggestedLab?: string | null;
 }) => {
   return (
     <div className="mt-20">
@@ -21,6 +23,7 @@ const ClinicianCard = ({
           <p className="m-4">
             Total Estimated Round Trip: {distance?.toFixed(2)} miles
           </p>
+          {suggestedLab && <h3 className="m-4">Lab Name: {suggestedLab}</h3>}
         </Card>
       )}
     </div>
